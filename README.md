@@ -56,6 +56,8 @@ my-pwa-experiment/
 
 <img width="1512" height="739" alt="Screenshot 2026-03-13 at 9 39 25 PM" src="https://github.com/user-attachments/assets/ec079e94-e1d6-4ab8-9f7c-3a717526d293" />
 
+## Local Deploy 
+https://fsd-pwa-e-3.vercel.app/
 
 ## 🛡 Disclaimer
 This is strictly an internal research division project. UI patterns and offline behaviors are subject to the specific caching strategies defined in the `vite.config.js` manifest.
